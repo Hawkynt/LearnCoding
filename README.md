@@ -1,6 +1,18 @@
 
 # Introduction
 
+[![License](https://img.shields.io/github/license/Hawkynt/LearnCoding)](https://github.com/Hawkynt/LearnCoding/blob/main/LICENSE)
+[![Language](https://img.shields.io/github/languages/top/Hawkynt/LearnCoding?color=8957D5)](https://github.com/Hawkynt/LearnCoding)
+
+![Last Commit](https://img.shields.io/github/last-commit/Hawkynt/LearnCoding?branch=main)
+![Activity](https://img.shields.io/github/commit-activity/m/Hawkynt/LearnCoding)
+
+[![Stars](https://img.shields.io/github/stars/Hawkynt/LearnCoding?color=FFD700)](https://github.com/Hawkynt/LearnCoding/stargazers)
+[![Forks](https://img.shields.io/github/forks/Hawkynt/LearnCoding?color=008080)](https://github.com/Hawkynt/LearnCoding/network/members)
+[![Issues](https://img.shields.io/github/issues/Hawkynt/LearnCoding)](https://github.com/Hawkynt/LearnCoding/issues)
+![Code Size](https://img.shields.io/github/languages/code-size/Hawkynt/LearnCoding?color=4CAF50)
+![Repo Size](https://img.shields.io/github/repo-size/Hawkynt/LearnCoding?color=FF9800)
+
 Learning a new programming language can be daunting, and many people find themselves overwhelmed by the vast amount of information and concepts to grasp. It's not uncommon to see "expert" on CVs, even though individuals may still struggle with the basics. This article provides a clear, structured plan to help you navigate the learning process effectively, dividing your knowledge into manageable levels. While it's natural to have expertise in different areas, this guide emphasizes the importance of building a solid foundation and stacking your knowledge progressively.
 
 # Background
