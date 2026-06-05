@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_call: {}
+
+# Article repo: the shippable artifact is the article itself. The real check
+# (minimum-viable CI) is rendering it — a document pandoc can't compile is a
+# broken document. Produces downloadable HTML + PDF artifacts.
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install pandoc + XeLaTeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex fonts-dejavu
+
+      # Badges/Support imagery are web chrome, not article content — and pandoc
+      # would try to download the remote shields.io images for the PDF.
+      - name: Prepare article source (strip web-only badge imagery)
+        run: grep -vE '(img\.shields\.io|actions/workflows/ci\.yml/badge)' README.md > article.md
+
+      - name: Render HTML
+        run: pandoc article.md -f gfm -s --toc --metadata title-meta=LearnCoding -o LearnCoding.html
+
+      - name: Render PDF (XeLaTeX)
+        run: >
+          pandoc article.md -f gfm -s --toc
+          --pdf-engine=xelatex
+          -V mainfont="DejaVu Sans" -V monofont="DejaVu Sans Mono"
+          -V geometry:margin=2.5cm
+          -o LearnCoding.pdf
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: article
+          path: |
+            LearnCoding.html
+            LearnCoding.pdf
+
+      # Advisory: lint never blocks a content fix.
+      - name: Lint markdown
+        continue-on-error: true
+        run: npx --yes markdownlint-cli2 "README.md"
