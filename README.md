@@ -1,7 +1,7 @@
 # LearnCoding
 
-[![License](https://img.shields.io/github/license/Hawkynt/LearnCoding)](https://github.com/Hawkynt/LearnCoding/blob/main/LICENSE)
-[![Language](https://img.shields.io/github/languages/top/Hawkynt/LearnCoding?color=8957D5)](https://github.com/Hawkynt/LearnCoding)
+[![License](https://img.shields.io/badge/License-CC--BY--NC--SA--4.0-blue)](https://github.com/Hawkynt/LearnCoding/blob/main/LICENSE)
+[![Language](https://img.shields.io/badge/Language-Markdown-8957D5)](https://github.com/Hawkynt/LearnCoding)
 
 [![CI](https://github.com/Hawkynt/LearnCoding/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hawkynt/LearnCoding/actions/workflows/ci.yml)
 ![Last Commit](https://img.shields.io/github/last-commit/Hawkynt/LearnCoding?branch=main)
