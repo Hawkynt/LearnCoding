@@ -10,6 +10,11 @@ on:
 # Article repo: the shippable artifact is the article itself. The real check
 # (minimum-viable CI) is rendering it — a document pandoc can't compile is a
 # broken document. Produces downloadable HTML + PDF artifacts.
+# Force JavaScript-based actions to run on Node 24 instead of the deprecated
+# Node 20 ahead of the 2026-06-16 hard cutover.
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+
 jobs:
   build:
     runs-on: ubuntu-latest
