@@ -9,7 +9,8 @@ optional. The full house spec lives in the `Hawkynt/project-template` repo
 
 A **creative-content repo**: the article ("how to learn any programming
 language, level by level") lives in `README.md`. The "build" is rendering it
-— CI compiles HTML + PDF via pandoc/XeLaTeX and uploads them as artifacts.
+— `_build.yml` compiles HTML + PDF via pandoc/XeLaTeX, shared by CI, nightly
+and release so what's validated is exactly what's published.
 
 ## Commits
 
@@ -33,8 +34,18 @@ language, level by level") lives in `README.md`. The "build" is rendering it
    `## History` section current when the article content changes
    (`yyyyMMdd - <what>` entries, newest first).
 2. **Commit** (rules above) and **push**.
-3. **Wait for CI** and fix until green. A pushed change isn't done while the
+3. **Wait for CI** and fix until green.
+4. **Wait for the nightly**: on `main`, a successful CI run triggers
+   `nightly.yml` (renders the validated SHA, publishes the `nightly-yyyyMMdd`
+   prerelease with the PDF/HTML, GFS-prunes old nightlies). Watch it the same
+   way; if it fails, fix, go to 1.
+5. **Loop until everything is green.** A pushed change isn't done while any
    workflow it triggered is red.
+
+Stable releases are **manual** (`gh workflow run release.yml`) — they refresh
+`CHANGELOG.md` and publish the rendered PDF/HTML under a dated `vyyyyMMdd`
+tag. Never cut one unless explicitly asked. `CHANGELOG.md` is generated from
+commit subjects — never edit it by hand.
 
 ## Document conventions
 
