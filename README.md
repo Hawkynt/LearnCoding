@@ -13,7 +13,7 @@
 ![Code Size](https://img.shields.io/github/languages/code-size/Hawkynt/LearnCoding?color=4CAF50)
 ![Repo Size](https://img.shields.io/github/repo-size/Hawkynt/LearnCoding?color=FF9800)
 
-[![Release](https://img.shields.io/github/v/release/Hawkynt/LearnCoding?sort=semver)](https://github.com/Hawkynt/LearnCoding/releases/latest)
+[![Release](https://img.shields.io/github/v/release/Hawkynt/LearnCoding)](https://github.com/Hawkynt/LearnCoding/releases/latest)
 [![Nightly](https://img.shields.io/github/v/release/Hawkynt/LearnCoding?include_prereleases&sort=date&label=nightly&color=FF9800)](https://github.com/Hawkynt/LearnCoding/releases)
 [![Downloads](https://img.shields.io/github/downloads/Hawkynt/LearnCoding/total)](https://github.com/Hawkynt/LearnCoding/releases)
 
