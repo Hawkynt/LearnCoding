@@ -14,7 +14,7 @@
 ![Repo Size](https://img.shields.io/github/repo-size/Hawkynt/LearnCoding?color=FF9800)
 
 [![Release](https://img.shields.io/github/v/release/Hawkynt/LearnCoding)](https://github.com/Hawkynt/LearnCoding/releases/latest)
-[![Nightly](https://img.shields.io/github/v/release/Hawkynt/LearnCoding?include_prereleases&sort=date&label=nightly&color=FF9800)](https://github.com/Hawkynt/LearnCoding/releases)
+[![Nightly](https://img.shields.io/github/v/release/Hawkynt/LearnCoding?include_prereleases&sort=date&filter=nightly-*&label=nightly&color=FF9800)](https://github.com/Hawkynt/LearnCoding/releases)
 [![Downloads](https://img.shields.io/github/downloads/Hawkynt/LearnCoding/total)](https://github.com/Hawkynt/LearnCoding/releases)
 
 > A structured, level-by-level path for learning any new programming language — distilled from picking up many languages across paradigms — so you build a solid foundation and stack knowledge progressively instead of drowning in scattered tutorials.
