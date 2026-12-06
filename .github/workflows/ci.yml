@@ -2,12 +2,13 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches-ignore: [main, merge-train]
   pull_request:
     branches: [main]
   # release.yml calls this via `uses: ./.github/workflows/ci.yml` so releases
   # run the exact same check as per-PR CI.
   workflow_call: {}
+  workflow_dispatch: {}
 
 # Article repo: the shippable artifact is the article itself. The real check
 # (minimum-viable CI) is rendering it — a document pandoc can't compile is a

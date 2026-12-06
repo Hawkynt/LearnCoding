@@ -19,6 +19,8 @@
 
 > A structured, level-by-level path for learning any new programming language — distilled from picking up many languages across paradigms — so you build a solid foundation and stack knowledge progressively instead of drowning in scattered tutorials.
 
+![LearnCoding](docs/hero.svg)
+
 
 ## Introduction
 

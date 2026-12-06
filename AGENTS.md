@@ -33,8 +33,11 @@ and release so what's validated is exactly what's published.
    `pandoc README.md -f gfm -s --toc -o /tmp/check.html` — and keep the
    `## History` section current when the article content changes
    (`yyyyMMdd - <what>` entries, newest first).
-2. **Commit** (rules above) and **push**.
+2. **Commit** (rules above), **push** to a working branch and open a pull request to `main`.
 3. **Wait for CI** and fix until green.
+   The pull request merges through the **merge train** once its gate run is green — the
+   owner's pull requests automatically, anybody else's after the owner comments `/merge`.
+   Never push to `main`, never merge by hand.
 4. **Wait for the nightly**: on `main`, a successful CI run triggers
    `nightly.yml` (renders the validated SHA, publishes the `nightly-yyyyMMdd`
    prerelease with the PDF/HTML, GFS-prunes old nightlies). Watch it the same
